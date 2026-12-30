@@ -1,15 +1,25 @@
-# PromptSiM for Android
+# PromptSiM
 
-PromptSiM follows your voice as you read a script. You can also scroll at a fixed speed, rehearse a presentation or record video.
+PromptSiM is a teleprompter for Android phones and tablets. It follows your voice as you read in Romanian or English. You can also scroll at a fixed speed, rehearse a presentation or record video.
 
-[Official website](https://prompt.stabilityinmotion.ro/) · [Android releases](https://github.com/stabilityinmotion/prompt/releases) · [Speech models](https://github.com/stabilityinmotion/speech-models)
+[Official website](https://prompt.stabilityinmotion.ro/) · [Download and installation guide](https://prompt.stabilityinmotion.ro/download) · [GitHub Releases](https://github.com/stabilityinmotion/prompt/releases)
 
 ## Installing PromptSiM
 
-Use Android 12 or later. When a release is available, open its **Assets** section and choose the file ending in `.apk`. The automatically generated source archives contain repository documentation only. The application source code is private.
+You need **Android 12 or later**. Check the download page for availability. Once a release is published, open **Assets** on GitHub and download the file ending in `.apk`. To verify the download, compare its SHA-256 checksum with the one published on the website for the same version.
 
-## Choosing a speech model
+## Voice tracking and offline use
 
-Choose the language you speak when reading your script. Voice tracking uses a separate model for each language. You can edit scripts and use fixed-speed scrolling without a model.
+Choose the [speech model](https://github.com/stabilityinmotion/speech-models) for the language you speak. PromptSiM recognises speech on your device. You can edit scripts and use fixed-speed scrolling without a model.
 
-Speech recognition runs on your device. The public release will require internet access for downloads, updates and periodic checks. You can rehearse and record offline between checks.
+The app needs an internet connection to download models and updates and to check periodically for new versions. You can rehearse and record offline between checks.
+
+## About this repository
+
+This repository distributes PromptSiM releases. **The application source code is private.** GitHub’s automatic “Source code” archives contain only the repository files at the time of each release. To install the app, use the APK.
+
+PromptSiM uses `catalog.json` as a signed list of app and speech model versions. Its format may change, so please avoid depending on it in other applications.
+
+[Terms of Use](https://prompt.stabilityinmotion.ro/terms) · [Privacy](https://prompt.stabilityinmotion.ro/privacy) · [Licences and credits](https://prompt.stabilityinmotion.ro/licences)
+
+© Petho Laszlo-Robert PFA, Romania · [prompt@stabilityinmotion.ro](mailto:prompt@stabilityinmotion.ro)
