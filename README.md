@@ -22,4 +22,4 @@ PromptSiM uses `catalog.json` as a signed list of app and speech model versions.
 
 [Terms of Use](https://prompt.stabilityinmotion.ro/terms) · [Privacy](https://prompt.stabilityinmotion.ro/privacy) · [Licences and credits](https://prompt.stabilityinmotion.ro/licences)
 
-© Petho Laszlo-Robert PFA, Romania · [prompt@stabilityinmotion.ro](mailto:prompt@stabilityinmotion.ro)
+© Petho Laszlo-Robert, Romania · [prompt@stabilityinmotion.ro](mailto:prompt@stabilityinmotion.ro)
